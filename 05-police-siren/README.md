@@ -2,6 +2,10 @@
 
 Build a police-style siren with alternating red and blue LEDs and a passive buzzer. The buzzer repeatedly sweeps between 600 and 1400 Hz, while the LEDs switch every 150 ms.
 
+## Video tutorial
+
+Watch the published lesson on YouTube: [ESP32 Police Siren](https://youtu.be/R9AFJtqLzSs).
+
 ## Parts
 
 - ESP32 HW-394 (30-pin, USB-C)
