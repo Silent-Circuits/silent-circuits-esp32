@@ -1,0 +1,3 @@
+# Preserve the original publication files and their SHA-256 checksums.
+3d-printing/*.stl -text
+firmware/clock/clock.ino -text

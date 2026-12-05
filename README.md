@@ -2,6 +2,12 @@
 
 Free ESP32 and Arduino IDE projects from the Silent Circuits YouTube channel.
 
+## Projects
+
+| Project | Description | Files |
+| --- | --- | --- |
+| [Retro Wi-Fi Clock](projects/retro-wifi-clock/) | A retro desktop clock with an ESP32-C3, white TM1637 display, and a two-colour printed enclosure | Firmware, five STL models, wiring, and assembly notes |
+
 ## Lessons
 
 | Folder | Project | Status |
