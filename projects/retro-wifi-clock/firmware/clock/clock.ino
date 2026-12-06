@@ -3,7 +3,7 @@
   Silent Circuits
   Retro Wi-Fi Clock V1.1
 
-  Board: ESP32-C3 SuperMini
+  Board: ESP32-S3 SuperMini
   Display: TM1637 (white)
 
   CLK -> GPIO4

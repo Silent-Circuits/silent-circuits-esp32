@@ -1,6 +1,6 @@
 # Retro Wi-Fi Clock
 
-A small desktop clock by **Silent Circuits**, combining a white LED display with a rounded, two-colour enclosure inspired by vintage radios. An ESP32-C3 synchronises the time over Wi-Fi; the rear USB-C port handles both power and firmware uploads.
+A small desktop clock by **Silent Circuits**, combining a white LED display with a rounded, two-colour enclosure inspired by vintage radios. An ESP32-S3 synchronises the time over Wi-Fi; the rear USB-C port handles both power and firmware uploads.
 
 ![Retro Wi-Fi Clock — the finished Silent Circuits build](images/retro-wifi-clock.jpg)
 
@@ -17,22 +17,22 @@ A small desktop clock by **Silent Circuits**, combining a white LED display with
 
 | File | Description |
 | --- | --- |
-| [firmware/clock/clock.ino](firmware/clock/clock.ino) | Original Retro Wi-Fi Clock V1.1 firmware |
+| [firmware/clock/clock.ino](firmware/clock/clock.ino) | Retro Wi-Fi Clock V1.1 firmware |
 | [3d-printing/body.stl](3d-printing/body.stl) | Main enclosure |
 | [3d-printing/front.stl](3d-printing/front.stl) | Grooved display panel |
 | [3d-printing/rear.stl](3d-printing/rear.stl) | Removable rear cover with USB-C opening |
 | [3d-printing/esp_holder.stl](3d-printing/esp_holder.stl) | Internal ESP32 board holder |
 | [3d-printing/foot.stl](3d-printing/foot.stl) | One foot; print four |
 | [3d-printing/README.md](3d-printing/README.md) | Print notes and model dimensions |
-| [SHA256SUMS.txt](SHA256SUMS.txt) | Checksums of the original firmware and STL files |
+| [SHA256SUMS.txt](SHA256SUMS.txt) | Checksums of the firmware and STL files |
 
-The firmware and five STL files are supplied unchanged from the project's publication folder. This release includes printable meshes; editable CAD/OpenSCAD sources are not included.
+The five STL files are supplied unchanged from the project's publication folder. The firmware's board identification has been corrected to ESP32-S3 SuperMini; its GPIO assignments and behaviour are unchanged. This release includes printable meshes; editable CAD/OpenSCAD sources are not included.
 
 ## Hardware
 
 | Part | Quantity / notes |
 | --- | --- |
-| ESP32-C3 SuperMini | 1; check your board's dimensions and USB-C placement |
+| ESP32-S3 SuperMini | 1; check your board's dimensions and USB-C placement |
 | TM1637 four-digit display | 1, white LEDs; dimensions below |
 | Printed enclosure parts | Body, front, rear, ESP holder, and four feet |
 | M3 screws | For the panels, display, holder, and feet; choose lengths to suit each joint |
@@ -48,7 +48,7 @@ The ESP holder is intended for a **23.5 × 18.5 mm** PCB. The measured USB-C pro
 
 Wire the display with USB power disconnected. The pin names below match the supplied sketch.
 
-| TM1637 | ESP32-C3 SuperMini |
+| TM1637 | ESP32-S3 SuperMini |
 | --- | --- |
 | CLK | GPIO4 |
 | DIO | GPIO5 |
@@ -78,7 +78,7 @@ const char* TIME_ZONE = "GMT0BST,M3.5.0/1,M10.5.0/2";
 
 Change `TIME_ZONE` for your location; the sketch also includes UTC and Latvia examples. `BRIGHTNESS` is adjustable from `0` to `7` and defaults to `4`.
 
-Select **ESP32C3 Dev Module**, choose the board's serial port, and upload through USB-C. Use a 2.4 GHz Wi-Fi network. There is no browser-based Wi-Fi setup: credentials are configured in the sketch. Keep your edited credentials private when sharing code.
+Select **ESP32S3 Dev Module**, choose the board's serial port, and upload through USB-C. Use a 2.4 GHz Wi-Fi network. There is no browser-based Wi-Fi setup: credentials are configured in the sketch. Keep your edited credentials private when sharing code.
 
 On startup the display shows `----` until valid time is available. The clock uses `pool.ntp.org`, `time.google.com`, and `time.cloudflare.com`, and retries a lost Wi-Fi connection every 15 seconds. After power loss it needs internet access to acquire the time again; no battery-backed RTC is included.
 
@@ -93,7 +93,7 @@ On startup the display shows `----` until valid time is available. The clock use
 
 ## Validation
 
-The original sketch compiles successfully for `esp32:esp32:esp32c3` using **ESP32 core 3.3.12** and **TM1637 1.2.0**. The build uses 976,529 bytes of program storage (74%) and 37,552 bytes of global RAM (11%). This compile check does not replace testing on the physical clock.
+The sketch compiles successfully for `esp32:esp32:esp32s3` using **ESP32 core 3.3.12** and **TM1637 1.2.0**. The build uses 888,017 bytes of program storage (67%) and 46,136 bytes of global RAM (14%). This compile check does not replace testing on the physical clock.
 
 All five supplied meshes were checked for closed, consistently oriented edges and degenerate triangles at a 0.0001 mm vertex comparison tolerance. Each is a single connected component and fits inside a 180 × 180 × 180 mm build volume. See the [mesh report](3d-printing/mesh-validation.json) for dimensions and checksums. This is a geometry check, not a physical fit test of every board variant.
 
