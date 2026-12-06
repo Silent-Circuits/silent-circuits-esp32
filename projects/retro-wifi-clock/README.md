@@ -4,6 +4,10 @@ A small desktop clock by **Silent Circuits**, combining a white LED display with
 
 ![Retro Wi-Fi Clock — the finished Silent Circuits build](images/retro-wifi-clock.jpg)
 
+## Project video
+
+[Watch the Retro Wi-Fi Clock build on YouTube](https://youtu.be/Iq2M0iQFwUo) — 3D printing, assembly, coding, and the finished clock in action.
+
 ## Features
 
 - Four-digit, 24-hour display with leading zeroes and a blinking separator.
