@@ -1,4 +1,4 @@
-# Lesson 06 · ESP32 Knight Rider LED Scanner
+# ESP32 LED Scanner – Knight Rider Effect
 
 Create a smooth red scanning-light effect inspired by the KITT-style scanner, using **eight individual 5 mm red LEDs** and PWM on an ESP32 HW-394. The brightest point sweeps back and forth while earlier LEDs fade gradually.
 
@@ -8,7 +8,7 @@ This is an independent Silent Circuits electronics project, not an officially li
 
 | File | Purpose |
 | --- | --- |
-| [06-knight-rider.ino](06-knight-rider.ino) | Original Arduino IDE sketch (copied unchanged from the supplied Google Drive file) |
+| [06-led-scanner.ino](06-led-scanner.ino) | Original Arduino IDE sketch (copied unchanged from the supplied Google Drive file) |
 | [3d-printing/body_REVIEW.stl](3d-printing/body_REVIEW.stl) | 3D-printed main body |
 | [3d-printing/bottom_REVIEW.stl](3d-printing/bottom_REVIEW.stl) | 3D-printed bottom piece |
 | [3d-printing/diffuser_0.4mm_PRINT_REVIEW.stl](3d-printing/diffuser_0.4mm_PRINT_REVIEW.stl) | Thin white PLA diffuser: 0.4 mm variant |

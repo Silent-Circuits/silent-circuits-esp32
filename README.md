@@ -17,7 +17,7 @@ Free ESP32 and Arduino IDE projects from the Silent Circuits YouTube channel.
 | [`03-push-button`](03-push-button/) | Control an LED with a push button | Published |
 | [`04-pwm-led-dimmer`](04-pwm-led-dimmer/) | Fade an LED with PWM | Published |
 | [`05-police-siren`](05-police-siren/) | Red and blue LED police siren with passive buzzer | Published |
-| [`06-knight-rider`](06-knight-rider/) | 8-LED Knight Rider scanner with PWM and 3D-printable enclosure | Files available |
+| [`06-led-scanner`](06-led-scanner/) | 8-LED Scanner – Knight Rider Effect (PWM) with 3D-printable enclosure | Files available |
 
 Each published lesson gets a numbered folder and an English README with a parts list, wiring instructions, and upload steps. The main `.ino` file uses the same name as its sketch folder so it opens directly in Arduino IDE. For example, the first sketch lives at `01-blink-led/01-blink-led.ino`.
 
