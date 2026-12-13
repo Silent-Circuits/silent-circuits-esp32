@@ -4,6 +4,10 @@ Create a smooth red scanning-light effect inspired by the KITT-style scanner, us
 
 This is an independent Silent Circuits electronics project, not an officially licensed Knight Rider product.
 
+## Video tutorial
+
+[Watch the ESP32 LED Scanner – Knight Rider Effect tutorial on YouTube](https://youtu.be/qsw112ho4U8).
+
 ## Project files
 
 | File | Purpose |
